@@ -1,0 +1,11 @@
+<resources>
+    <string name="module_description">依類別摺疊或取消摺疊通知。啟用「系統介面」作用範圍後，儲存即生效。</string>
+    <string name="sort_direction">排序順序</string>
+    <string name="source_user">使用者安裝的應用程式</string>
+    <string name="no_channels">沒有已註冊的通知類別</string>
+    <string name="waiting_for_system_ui">等待系統介面連線</string>
+    <string name="follow_system">依系統設定</string>
+    <string name="reset_app_channels_summary">所有類別將恢復為「依系統設定」。</string>
+    <string name="reset_all_channels_summary">所有應用程式的通知類別將恢復為「依系統設定」。</string>
+    <string name="channel_rules_reset">已恢復為依系統設定</string>
+</resources>
