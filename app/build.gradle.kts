@@ -4,7 +4,7 @@ plugins {
     id("org.jetbrains.kotlin.plugin.serialization") version "2.5.0"
 }
 
-val buildNumber = providers.gradleProperty("notyVersionCode").orElse("13").get().toInt()
+val buildNumber = providers.gradleProperty("notyVersionCode").orElse("14").get().toInt()
 val miuixVersion = "0.9.5-rc07"
 val licenseMetadata = tasks.register<Jar>("licenseMetadata") {
     destinationDirectory.set(layout.buildDirectory.dir("intermediates/licenseMetadata"))
