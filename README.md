@@ -2,39 +2,43 @@
 
 简体中文 · [English](README.en.md)
 
-NotyIsFolded 是 HyperOS 的 LSPosed 模块。你可以按应用和通知类别，把通知折叠到「更多通知」或移回主列表。通知原有的重要程度保持不变。
+NotyIsFolded 是面向 HyperOS 的 LSPosed 模块，用于按应用和通知类别（`NotificationChannel`）配置折叠规则，将通知折叠至「更多通知」或在通知列表中正常显示。模块不修改通知原有的重要程度。
 
 本项目由人工智能生成。
 
 ## 安装和使用
 
-需要 Android 14 或更高版本、带「更多通知」的 HyperOS，以及支持 libxposed API 102 的 LSPosed。HyperOS 4 已实机验证，HyperOS 1–3 为实验性支持。
+环境要求：Android 14 或更高版本、具备「更多通知」折叠功能的 HyperOS，以及支持 libxposed API 102 的 LSPosed。HyperOS 4 已实机验证，HyperOS 1–3 为实验性支持。
 
 1. 安装 [Releases](https://github.com/Gitucc/NotyIsFolded/releases) 中的 APK。
-2. 在 LSPosed 启用模块，把「系统界面」（`com.android.systemui`）加入作用域，然后重启系统界面一次。
-3. 打开应用，选中应用和通知类别，再选择「折叠」「取消折叠」或「跟随系统」。
+2. 在 LSPosed 中启用模块，将「系统界面」（`com.android.systemui`）纳入作用域，并重启一次系统界面。
+3. 打开 NotyIsFolded，选择目标应用及通知类别，将规则设为「折叠」「取消折叠」或「跟随系统」。
 
-保存规则即生效。要恢复所有通知的系统行为，可以在设置中重置规则，也可以移除作用域后重启系统界面。
+规则保存后即时生效。如需恢复所有通知的系统默认行为，可在设置中重置通知规则，或将「系统界面」移出作用域并重启系统界面。
 
-设置里的「全部折叠」适用于重要程度为 1 的通知类别。筛选和最近通知时间排序使用模块观察到的类别和时间，打开对应页面时读取这些记录并保存在本机。
+功能说明：
+
+- 设置中的「全部折叠」作用于重要程度为 1（`IMPORTANCE_MIN`）的通知类别。
+- 筛选与「最近通知时间」排序基于模块运行期间记录的通知类别与发送时间，打开对应页面时同步并保存在本机。
+- 设置支持通知规则与配置的备份还原，以及从启动器隐藏应用图标（隐藏后仍可在 LSPosed 中打开）。
 
 ## 构建
 
-使用 JDK 21 或更高版本和 Android SDK 37。运行 `./gradlew :app:assembleDebug`，Windows 上运行 `gradlew.bat :app:assembleDebug`。
+需要 JDK 21 或更高版本和 Android SDK 37.2。在项目根目录运行 `./gradlew :app:assembleDebug`（Windows 上运行 `gradlew.bat :app:assembleDebug`）。
 
-APK 路径为 `app/build/outputs/apk/debug/app-debug.apk`。
+构建产物位于 `app/build/outputs/apk/debug/app-debug.apk`。
 
-GitHub Actions 会在推送到 `main` 或提交面向 `main` 的 PR 时构建 Debug 和 Release APK，并运行 Android Lint。Debug APK 和 Lint 报告可在运行记录的 Artifacts 中下载。
+推送到 `main` 或提交面向 `main` 的 PR 时，GitHub Actions 会构建 Debug 与 Release APK 并运行 Android Lint。Debug APK 与 Lint 报告可在对应运行记录的 Artifacts 中下载。
 
 ## 反馈问题
 
-请到 [GitHub Issues](https://github.com/Gitucc/NotyIsFolded/issues) 提交问题或功能建议。
+请通过 [GitHub Issues](https://github.com/Gitucc/NotyIsFolded/issues) 提交缺陷报告或功能建议。
 
-反馈故障时，请写明设备型号、Android 和 HyperOS 版本，以及 LSPosed 和 NotyIsFolded 版本。说明复现步骤、预期结果和实际结果。
+提交缺陷报告时，请提供设备型号、Android 与 HyperOS 版本、LSPosed 与 NotyIsFolded 版本，并说明复现步骤、预期结果与实际结果。
 
-可以附上相关截图或 LSPosed 日志片段。上传前请遮盖通知内容、账号等个人信息。
+可附带相关截图或 LSPosed 日志片段。上传前请遮盖通知内容、账号等个人信息。
 
-提交功能建议时，请说明使用场景和希望实现的行为。
+提交功能建议时，请说明使用场景和预期行为。
 
 ## 许可证
 
