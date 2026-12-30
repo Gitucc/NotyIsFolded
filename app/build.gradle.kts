@@ -41,6 +41,26 @@ android {
     packaging {
         resources.merges += "META-INF/xposed/*"
     }
+    val keystoreFile = rootProject.file("keystore.properties")
+    if (keystoreFile.isFile) {
+        val signing = keystoreFile.readLines()
+            .filter { it.isNotBlank() && !it.trimStart().startsWith("#") && '=' in it }
+            .associate { it.substringBefore('=').trim() to it.substringAfter('=') }
+        if (listOf("storeFile", "storePassword", "keyAlias", "keyPassword").all { !signing[it].isNullOrEmpty() }) {
+            signingConfigs.create("release") {
+                storeFile = rootProject.file(signing.getValue("storeFile").trim())
+                storePassword = signing.getValue("storePassword")
+                keyAlias = signing.getValue("keyAlias")
+                keyPassword = signing.getValue("keyPassword")
+                enableV3Signing = true
+            }
+            buildTypes {
+                release {
+                    signingConfig = signingConfigs.getByName("release")
+                }
+            }
+        }
+    }
 }
 
 dependencies {
