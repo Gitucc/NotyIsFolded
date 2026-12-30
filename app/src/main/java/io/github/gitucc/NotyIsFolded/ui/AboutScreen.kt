@@ -37,11 +37,11 @@ import top.yukonga.miuix.kmp.utils.scrollEndHaptic
 private const val SOURCE_REPOSITORY = "Gitucc/NotyIsFolded"
 
 private val openSourceLibraries = listOf(
-    Triple("Miuix", "Apache-2.0", "https://github.com/compose-miuix-ui/miuix/blob/v0.9.4/LICENSE"),
+    Triple("Miuix", "Apache-2.0", "https://github.com/compose-miuix-ui/miuix/blob/v0.9.5-rc07/LICENSE"),
     Triple("libxposed API", "Apache-2.0", "https://github.com/libxposed/api/blob/master/LICENSE"),
     Triple("libxposed Service", "Apache-2.0", "https://github.com/libxposed/service/blob/master/LICENSE"),
     Triple("AndroidX", "Apache-2.0", "https://android.googlesource.com/platform/frameworks/support/+/androidx-main/LICENSE.txt"),
-    Triple("MaterialKolor", "MIT / Apache-2.0", "https://github.com/jordond/MaterialKolor/tree/5.0.1#license"),
+    Triple("MaterialKolor", "MIT / Apache-2.0", "https://github.com/jordond/MaterialKolor/tree/6.1.0#license"),
 )
 
 @Composable

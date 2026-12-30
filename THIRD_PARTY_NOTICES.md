@@ -6,7 +6,7 @@ The following components are covered by the [Apache License 2.0](licenses/Apache
 
 - [AndroidX and Jetpack Compose](https://android.googlesource.com/platform/frameworks/support/)
 - [Compose Multiplatform](https://github.com/JetBrains/compose-multiplatform)
-- [Kotlin](https://github.com/JetBrains/kotlin), [Kotlin Coroutines](https://github.com/Kotlin/kotlinx.coroutines), [Kotlin Serialization](https://github.com/Kotlin/kotlinx.serialization), and [JetBrains Annotations](https://github.com/JetBrains/java-annotations)
+- [Kotlin](https://github.com/JetBrains/kotlin), [Kotlin Coroutines](https://github.com/Kotlin/kotlinx.coroutines), [Kotlin Serialization](https://github.com/Kotlin/kotlinx.serialization), [Kotlin Immutable Collections](https://github.com/Kotlin/kotlinx.collections.immutable), and [JetBrains Annotations](https://github.com/JetBrains/java-annotations)
 - [Miuix](https://github.com/compose-miuix-ui/miuix)
 - [libxposed API](https://github.com/libxposed/api) and [libxposed Service](https://github.com/libxposed/service)
 - [Guava ListenableFuture](https://github.com/google/guava), [JSpecify](https://github.com/jspecify/jspecify), and [Poko Annotations](https://github.com/drewhamilton/Poko)
@@ -15,4 +15,4 @@ The following components are covered by the [Apache License 2.0](licenses/Apache
 
 ## MIT License
 
-[MaterialKolor](https://github.com/jordond/MaterialKolor/tree/5.0.1) is available under its [MIT License](licenses/MaterialKolor-MIT.txt). Its generated Material Color Utilities code is covered by the Apache License 2.0.
+[MaterialKolor](https://github.com/jordond/MaterialKolor/tree/6.1.0) is available under its [MIT License](licenses/MaterialKolor-MIT.txt). Its generated Material Color Utilities code is covered by the Apache License 2.0.

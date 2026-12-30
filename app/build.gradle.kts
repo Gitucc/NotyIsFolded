@@ -1,10 +1,11 @@
 plugins {
     id("com.android.application") version "9.5.3"
-    id("org.jetbrains.kotlin.plugin.compose") version "2.4.21"
-    id("org.jetbrains.kotlin.plugin.serialization") version "2.4.21"
+    id("org.jetbrains.kotlin.plugin.compose") version "2.5.0"
+    id("org.jetbrains.kotlin.plugin.serialization") version "2.5.0"
 }
 
 val buildNumber = providers.gradleProperty("notyVersionCode").orElse("13").get().toInt()
+val miuixVersion = "0.9.5-rc07"
 val licenseMetadata = tasks.register<Jar>("licenseMetadata") {
     destinationDirectory.set(layout.buildDirectory.dir("intermediates/licenseMetadata"))
     into("META-INF/notyisfolded") {
@@ -15,7 +16,11 @@ val licenseMetadata = tasks.register<Jar>("licenseMetadata") {
 
 android {
     namespace = "io.github.gitucc.NotyIsFolded"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         applicationId = "io.github.gitucc.NotyIsFolded"
@@ -40,11 +45,12 @@ android {
 
 dependencies {
     runtimeOnly(files(licenseMetadata))
-    implementation("androidx.activity:activity-compose:1.13.0")
-    implementation("top.yukonga.miuix.kmp:miuix-ui-android:0.9.4")
-    implementation("top.yukonga.miuix.kmp:miuix-preference-android:0.9.4")
-    implementation("top.yukonga.miuix.kmp:miuix-nav:0.9.4")
+    implementation("androidx.activity:activity-compose:1.13.1")
+    implementation("top.yukonga.miuix.kmp:miuix-ui-android:$miuixVersion")
+    implementation("top.yukonga.miuix.kmp:miuix-preference-android:$miuixVersion")
+    implementation("top.yukonga.miuix.kmp:miuix-icons-symbol-android:$miuixVersion")
+    implementation("top.yukonga.miuix.kmp:miuix-nav-android:$miuixVersion")
     compileOnly("io.github.libxposed:api:102.0.0")
     implementation("io.github.libxposed:service:102.0.0")
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
 }
