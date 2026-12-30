@@ -53,6 +53,8 @@
     <string name="wallpaper_colors">རྒྱབ་ངོས་པར་གྱི་ཚོན་མདངས།</string>
     <string name="wallpaper_colors_summary">རྒྱབ་ངོས་པར་གྱི་ Monet ཚོན་མདངས་སྤྱོད།</string>
     <string name="app_language">མཉེན་ཆས་ཀྱི་སྐད་ཡིག</string>
+    <string name="hide_launcher_icon">མཉེན་ཆས་ཀྱི་མཚོན་རྟགས་སྦས་པ།</string>
+    <string name="hide_launcher_icon_summary">ད་དུང་ LSPosed ནང་ནས་ཁ་ཕྱེ་ཐུབ།</string>
     <string name="about">སྐོར།</string>
     <string name="app_license">ཆོག་མཆན་ཡིག་ཆ།</string>
     <string name="source_code">ཁུངས་ཀོཌ།</string>

@@ -28,6 +28,7 @@ internal data class BackupPreferences(
     val ascending: Boolean,
     val source: AppSource,
     val languageTags: String,
+    val hideLauncherIcon: Boolean = false,
 )
 
 internal enum class BackupChecksum { MATCH, ABSENT, MISMATCH }

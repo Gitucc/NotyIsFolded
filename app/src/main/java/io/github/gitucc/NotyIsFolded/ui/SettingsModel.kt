@@ -5,6 +5,8 @@ package io.github.gitucc.NotyIsFolded.ui
 
 import android.app.Application
 import android.app.LocaleManager
+import android.content.ComponentName
+import android.content.pm.PackageManager
 import android.net.Uri
 import android.os.Bundle
 import android.os.LocaleList
@@ -92,9 +94,13 @@ class SettingsModel(app: Application) : AndroidViewModel(app) {
 
     private val resolver = app.contentResolver
     private val locales = app.getSystemService(LocaleManager::class.java)
+    private val packageManager = app.packageManager
+    private val launcherAlias = ComponentName(app, "${MainActivity::class.java.packageName}.LauncherAlias")
     var themeMode by mutableStateOf(AppThemeMode.SYSTEM)
         private set
     var monetColors by mutableStateOf(false)
+        private set
+    var hideLauncherIcon by mutableStateOf(isLauncherIconHidden())
         private set
     private val iconStore = AppIconStore()
     private val bridge: SystemUiBridge = SystemUiBridge(
@@ -162,6 +168,20 @@ class SettingsModel(app: Application) : AndroidViewModel(app) {
         local.saveMonet(enabled)
     }
 
+    private fun isLauncherIconHidden(): Boolean =
+        packageManager.getComponentEnabledSetting(launcherAlias) == PackageManager.COMPONENT_ENABLED_STATE_DISABLED
+
+    fun setLauncherIconHidden(hidden: Boolean) {
+        if (hidden == isLauncherIconHidden()) {
+            hideLauncherIcon = hidden
+            return
+        }
+        val state = if (hidden) PackageManager.COMPONENT_ENABLED_STATE_DISABLED
+            else PackageManager.COMPONENT_ENABLED_STATE_DEFAULT
+        packageManager.setComponentEnabledSetting(launcherAlias, state, PackageManager.DONT_KILL_APP)
+        hideLauncherIcon = isLauncherIconHidden()
+    }
+
     fun toggleFilter(value: Boolean) {
         filterSeen = value
         local.saveFilterSeen(value)
@@ -221,7 +241,14 @@ class SettingsModel(app: Application) : AndroidViewModel(app) {
         }
         val snapshot = rules
         val preferences = BackupPreferences(
-            themeMode, monetColors, filterSeen, appSort, ascending, appSource, locales.applicationLocales.toLanguageTags(),
+            themeMode,
+            monetColors,
+            filterSeen,
+            appSort,
+            ascending,
+            appSource,
+            locales.applicationLocales.toLanguageTags(),
+            isLauncherIconHidden(),
         )
         runBackupIo(R.string.backup_export_failed) {
             withContext(Dispatchers.IO) {
@@ -263,6 +290,7 @@ class SettingsModel(app: Application) : AndroidViewModel(app) {
         notice = AppNotice.Message(R.string.backup_restored)
         val language = LocaleList.forLanguageTags(preferences.languageTags)
         if (locales.applicationLocales != language) locales.applicationLocales = language
+        setLauncherIconHidden(preferences.hideLauncherIcon)
     }
 
     private fun runBackupIo(@StringRes failure: Int, action: suspend () -> Unit) {

@@ -53,6 +53,8 @@
     <string name="wallpaper_colors">Farben des Hintergrundbilds</string>
     <string name="wallpaper_colors_summary">Monet-Farben aus dem Hintergrundbild verwenden</string>
     <string name="app_language">App-Sprache</string>
+    <string name="hide_launcher_icon">App-Symbol ausblenden</string>
+    <string name="hide_launcher_icon_summary">Die App lässt sich weiterhin über LSPosed öffnen</string>
     <string name="about">Über die App</string>
     <string name="app_license">Lizenz</string>
     <string name="source_code">Quellcode</string>

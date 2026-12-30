@@ -53,6 +53,8 @@
     <string name="wallpaper_colors">สีจากวอลเปเปอร์</string>
     <string name="wallpaper_colors_summary">ใช้สี Monet จากวอลเปเปอร์ของคุณ</string>
     <string name="app_language">ภาษาของแอป</string>
+    <string name="hide_launcher_icon">ซ่อนไอคอนแอป</string>
+    <string name="hide_launcher_icon_summary">ยังสามารถเปิดแอปจาก LSPosed ได้</string>
     <string name="about">เกี่ยวกับ</string>
     <string name="app_license">สัญญาอนุญาต</string>
     <string name="source_code">ซอร์สโค้ด</string>

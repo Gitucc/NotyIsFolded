@@ -53,6 +53,8 @@
     <string name="wallpaper_colors">تەگلىك رەسىم رەڭلىرى</string>
     <string name="wallpaper_colors_summary">تەگلىك رەسىمىدىكى Monet رەڭلىرىنى ئىشلىتىش</string>
     <string name="app_language">ئەپ تىلى</string>
+    <string name="hide_launcher_icon">ئەپ سىنبەلگىسىنى يوشۇرۇش</string>
+    <string name="hide_launcher_icon_summary">ئەپنى يەنىلا LSPosed دىن ئاچقىلى بولىدۇ</string>
     <string name="about">ھەققىدە</string>
     <string name="app_license">ئىجازەتنامە</string>
     <string name="source_code">مەنبە كودى</string>

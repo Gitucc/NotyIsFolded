@@ -57,6 +57,8 @@
     <string name="wallpaper_colors">Wallpaper colors</string>
     <string name="wallpaper_colors_summary">Use Monet colors from your wallpaper</string>
     <string name="app_language">App language</string>
+    <string name="hide_launcher_icon">Hide app icon</string>
+    <string name="hide_launcher_icon_summary">You can still open the app from LSPosed</string>
     <string name="about">About</string>
     <string name="app_license">License</string>
     <string name="source_code">Source code</string>

@@ -53,6 +53,8 @@
     <string name="wallpaper_colors">Kolory tapety</string>
     <string name="wallpaper_colors_summary">Użyj kolorów Monet z tapety</string>
     <string name="app_language">Język aplikacji</string>
+    <string name="hide_launcher_icon">Ukryj ikonę aplikacji</string>
+    <string name="hide_launcher_icon_summary">Aplikację nadal można otworzyć z poziomu LSPosed</string>
     <string name="about">Informacje o aplikacji</string>
     <string name="app_license">Licencja</string>
     <string name="source_code">Kod źródłowy</string>

@@ -136,6 +136,14 @@ private fun SettingsPage(
                 Column {
                     AppLanguagePreference()
                     PreferenceDivider()
+                    SwitchPreference(
+                        title = stringResource(R.string.hide_launcher_icon),
+                        summary = stringResource(R.string.hide_launcher_icon_summary),
+                        checked = model.hideLauncherIcon,
+                        switchColors = preferenceSwitchColors(MiuixTheme.colorScheme.surfaceContainer),
+                        onCheckedChange = model::setLauncherIconHidden,
+                    )
+                    PreferenceDivider()
                     ArrowPreference(title = stringResource(R.string.about), onClick = onAbout)
                 }
             }

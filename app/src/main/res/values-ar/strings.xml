@@ -53,6 +53,8 @@
     <string name="wallpaper_colors">ألوان الخلفية</string>
     <string name="wallpaper_colors_summary">استخدام ألوان Monet المستمدة من خلفية الشاشة</string>
     <string name="app_language">لغة التطبيق</string>
+    <string name="hide_launcher_icon">إخفاء أيقونة التطبيق</string>
+    <string name="hide_launcher_icon_summary">لا يزال بإمكانك فتح التطبيق من LSPosed</string>
     <string name="about">لمحة عن التطبيق</string>
     <string name="app_license">الترخيص</string>
     <string name="source_code">رمز المصدر</string>

@@ -53,6 +53,8 @@
     <string name="wallpaper_colors">Monet 桌布配色</string>
     <string name="wallpaper_colors_summary">使用桌布的 Monet 配色</string>
     <string name="app_language">應用程式語言</string>
+    <string name="hide_launcher_icon">隱藏應用程式圖示</string>
+    <string name="hide_launcher_icon_summary">從啟動器中隱藏，仍可在 LSPosed 中開啟</string>
     <string name="about">關於</string>
     <string name="app_license">授權條款</string>
     <string name="source_code">原始碼</string>

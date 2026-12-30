@@ -53,6 +53,8 @@
     <string name="wallpaper_colors">배경화면 색상</string>
     <string name="wallpaper_colors_summary">배경화면의 Monet 색상 사용</string>
     <string name="app_language">앱 언어</string>
+    <string name="hide_launcher_icon">앱 아이콘 숨기기</string>
+    <string name="hide_launcher_icon_summary">LSPosed에서 계속 열 수 있습니다</string>
     <string name="about">앱 정보</string>
     <string name="app_license">라이선스</string>
     <string name="source_code">소스 코드</string>

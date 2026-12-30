@@ -53,6 +53,8 @@
     <string name="wallpaper_colors">壁紙の色</string>
     <string name="wallpaper_colors_summary">壁紙に合わせて Monet の配色を使う</string>
     <string name="app_language">アプリの言語</string>
+    <string name="hide_launcher_icon">アプリアイコンを非表示</string>
+    <string name="hide_launcher_icon_summary">LSPosed から引き続き開けます</string>
     <string name="about">このアプリについて</string>
     <string name="app_license">ライセンス</string>
     <string name="source_code">ソースコード</string>

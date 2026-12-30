@@ -54,6 +54,8 @@
     <string name="wallpaper_colors">Cores do plano de fundo</string>
     <string name="wallpaper_colors_summary">Usar as cores Monet do plano de fundo</string>
     <string name="app_language">Idioma do app</string>
+    <string name="hide_launcher_icon">Ocultar ícone do app</string>
+    <string name="hide_launcher_icon_summary">O app ainda pode ser aberto pelo LSPosed</string>
     <string name="about">Sobre</string>
     <string name="app_license">Licença</string>
     <string name="source_code">Código-fonte</string>
